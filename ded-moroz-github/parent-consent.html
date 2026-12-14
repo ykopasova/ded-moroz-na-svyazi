@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e34">
+  <meta name="description" content="Информация о согласии законного представителя на обработку данных ребёнка для создания новогоднего подарка.">
+  <title>Согласие законного представителя ребёнка · Дед Мороз на связи</title>
+  <style>
+    :root {
+      --paper: #fff8e7;
+      --ink: #193e34;
+      --green: #153e34;
+      --deep: #0e3028;
+      --red: #9d263b;
+      --gold: #edc979;
+      --line: #e9d8b3;
+      --mute: #514e43;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.6 system-ui, -apple-system, sans-serif;
+    }
+    h1, h2, p { margin: 0; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
+    h1 { max-width: 20ch; font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -.05em; }
+    h2 { font-size: 1.35rem; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #bc6e2d; outline-offset: 4px; }
+    .wrap { width: min(820px, calc(100% - 40px)); margin: 0 auto; }
+    .top { background: var(--green); color: var(--paper); padding: 22px 0 34px; }
+    .topline { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 30px; }
+    .brand { color: var(--paper); font: 700 1.05rem Georgia, serif; text-decoration: none; }
+    .brand b { color: var(--gold); margin-right: 6px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 17px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: #19382e;
+      font-weight: 740;
+      line-height: 1.25;
+      text-align: center;
+      text-decoration: none;
+    }
+    .button:hover { filter: brightness(1.08); }
+    main { padding: 34px 0 48px; }
+    .document {
+      padding: clamp(22px, 5vw, 42px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fffdf6;
+    }
+    .sections { display: grid; gap: 24px; margin-top: 30px; }
+    .sections p { margin-top: 8px; color: var(--mute); }
+    .sections a { color: var(--red); }
+    footer { padding: 18px 0; background: var(--deep); color: #f4e6cb; font-size: .9rem; }
+    footer p + p { margin-top: 4px; }
+    @media (max-width: 520px) {
+      .wrap { width: calc(100% - 32px); }
+      .topline { align-items: flex-start; flex-direction: column; }
+      .topline .button { width: 100%; }
+      main { padding: 22px 0 32px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="topline">
+        <a class="brand" href="index.html"><b aria-hidden="true">✦</b> Дед Мороз на связи</a>
+        <a class="button" href="index.html">Вернуться на сайт</a>
+      </div>
+      <h1>Согласие законного представителя ребёнка</h1>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="document">
+      <div class="sections">
+        <section>
+          <h2>Оператор</h2>
+          <p>ИП Копасова Юлия Александровна, ИНН 744516274840, ОГРНИП 323508100136512. Email: <a href="mailto:ykopasova@inbox.ru">ykopasova@inbox.ru</a>.</p>
+        </section>
+        <section>
+          <h2>Согласие</h2>
+          <p>Заказчик подтверждает, что является родителем или законным представителем ребёнка и вправе предоставить его фотографию.</p>
+          <p>Законный представитель добровольно соглашается на обработку имени ребёнка, его фотографии, информации об увлечениях и пожеланиях для создания персонального новогоднего подарка. При изготовлении подарка применяются технологии искусственного интеллекта.</p>
+          <p>Фотографии ребёнка не публикуются и не используются в рекламе без отдельного разрешения законного представителя.</p>
+        </section>
+        <section>
+          <h2>Предоставление и отзыв</h2>
+          <p>Просмотр этой страницы сам по себе не означает предоставления согласия и не передаёт оператору персональные данные. Согласие получают отдельно при оформлении заказа в MAX, до отправки фотографии ребёнка.</p>
+          <p>Отозвать согласие можно, написав на <a href="mailto:ykopasova@inbox.ru">ykopasova@inbox.ru</a>.</p>
+          <p>Подробности обработки данных приведены в <a href="privacy.html">Политике обработки персональных данных</a>.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>✦ Дед Мороз на связи</p>
+      <p>ИП Копасова Юлия Александровна · ИНН 744516274840 · ОГРНИП 323508100136512</p>
+      <p>Email: <a href="mailto:ykopasova@inbox.ru">ykopasova@inbox.ru</a></p>
+    </div>
+  </footer>
+</body>
+</html>
